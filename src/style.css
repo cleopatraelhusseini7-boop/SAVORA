@@ -905,3 +905,117 @@ h1 {
 .meal-info span {
   font-weight: bold;
 }
+
+/* Snacks page */
+.snack-page {
+    background: #fff8e7;
+    color: #222;
+}
+
+.snack-page .header {
+    border-bottom: 4px solid #f4a900;
+}
+
+.snack-page .navbar a.active {
+    background: #222;
+    color: white;
+}
+
+.snack-page .container {
+    margin: 48px auto;
+}
+
+.snack-heading {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.snack-eyebrow {
+    margin-bottom: 8px;
+    color: #8a5c00;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.16em;
+}
+
+.snack-heading h1 {
+    margin: 0 0 10px;
+    color: #c78200;
+}
+
+.snack-heading > p:not(.snack-eyebrow) {
+    color: #555;
+}
+
+.snack-heading .snack-currency {
+    margin-top: 16px;
+    font-size: 0.9rem;
+}
+
+.snack-page .meal-card {
+    border-bottom: 3px solid #f4a900;
+}
+
+.snack-page .meal-info h2 {
+    color: #222;
+}
+
+.snack-page .meal-info p {
+    min-height: 42px;
+    color: #666;
+    line-height: 1.4;
+}
+
+.snack-page .meal-info span {
+    color: #8a5c00;
+    font-size: 1.1rem;
+}
+
+/* Beverages page */
+.beverages-page {
+    background: #fff8e7;
+    color: #222;
+}
+
+.beverages-page .header {
+    border-bottom: 4px solid #f4a900;
+}
+
+.beverages-page .navbar a.active {
+    background: #222;
+    color: white;
+}
+
+.beverages-page .details-page {
+    min-height: 65vh;
+}
+
+.beverages-page .details-heading h1 {
+    color: #c78200;
+}
+
+.beverages-eyebrow {
+    margin-bottom: 8px;
+    color: #8a5c00;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.16em;
+}
+
+.beverages-page .details-card {
+    border-bottom: 3px solid #f4a900;
+}
+
+.beverages-page .food-price {
+    color: #8a5c00;
+}
+
+.beverages-page .details-button {
+    background: #f4a900;
+    color: #222;
+}
+
+.beverages-page .details-button:hover {
+    background: #222;
+    color: white;
+}
